@@ -58,3 +58,130 @@ ul a{
   font-size: 16px;
   padding: 16px 12px;
 }
+.container{
+  width: 1600px;
+  background-color: #1A0B2E;
+ }
+
+/* Banner */
+.banner{
+  background: #1A0B2E;
+  background-image: url(../assets/hero-bg.png);
+  background-size: cover;
+  min-height: 760px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top:  40px 20px;
+  max-width:1600px;
+
+}
+
+.banner-content{
+  padding: 525px, 101px;
+    
+}
+
+.circle{
+  position: relative;
+  margin: auto;  
+}
+.circle-container{
+  position: absolute;
+  top: 250px;       
+  left: 54%;
+  width: 100px;
+
+}
+.banner h1{
+  font-size: 60px;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.banner p{
+  font-size: 16px;
+  color: #FFFFFF;
+  margin-bottom: 25px;
+  line-height: auto;
+}
+.buttons{
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.spotify{
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  background: linear-gradient(90deg, #F7E93F, #FB09B4,#9100F8);
+}
+
+.subscribe{
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+
+} 
+
+.about{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about h2{
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #FFFFFF;
+}
+
+.about-text{
+  color: #FFFFFF;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.25;
+  font-size: 16px;
+}
+.Numeric{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.Numeric-number h3{
+  font-size: 48px;
+  color: #00FF88;
+}
+
+.Numeric-number span{
+  font-size: 16px;
+  color: #aaa;
+}
+
+ 
+@media screen and (max-width: 768px){
+    .banner h1{
+        font-size: 36px;
+    }
+
+    .circle-container{
+        font-size: 45px;
+    }
+    .buttons{
+        flex-direction: column;
+    }
+    .Numeric{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
